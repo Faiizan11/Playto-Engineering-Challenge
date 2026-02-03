@@ -1,0 +1,8 @@
+django>=5.0
+djangorestframework
+django-cors-headers
+markdown
+django-filter
+gunicorn
+whitenoise
+psycopg2-binary
